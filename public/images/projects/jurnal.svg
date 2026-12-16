@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" role="img" aria-label="JURNAL MENGAJAR">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c2b4a"/><stop offset="1" stop-color="#3f4f86"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2" fill="#ffffff" opacity="0.16"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="750" fill="url(#g)"/>
+  <rect width="600" height="750" fill="url(#dots)"/>
+  <circle cx="510" cy="120" r="150" fill="#ef7b5a" opacity="0.22"/>
+  <circle cx="90" cy="690" r="120" fill="#ef7b5a" opacity="0.18"/>
+  <path d="M0 300 C180 250 360 340 600 280 L600 360 C380 420 180 340 0 390 Z" fill="#ef7b5a" opacity="0.16"/>
+  <rect x="44" y="44" width="512" height="662" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="48" y="112" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="22" letter-spacing="4" fill="#ef7b5a">EDUCATION APP</text>
+  <text x="48" y="212" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="108" fill="#ffffff" opacity="0.14">JM</text>
+  <rect x="48" y="228" width="78" height="8" rx="4" fill="#ef7b5a"/>
+  <text x="48" y="500" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="58" fill="#ffffff">JURNAL</text><text x="48" y="566" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="58" fill="#ffffff">MENGAJAR</text>
+  <text x="48" y="660" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#ffffff" opacity="0.82">Fuad Hasan · Portfolio</text>
+</svg>

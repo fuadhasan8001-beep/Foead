@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2f4f3"/><stop offset="1" stop-color="#dfe7ea"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g fill="none" stroke="#c9d3d8" stroke-width="2" opacity="0.6">
+    <path d="M-50 150 C 250 80, 500 220, 800 150 S 1250 120, 1300 180"/>
+    <path d="M-50 230 C 250 160, 500 300, 800 230 S 1250 200, 1300 260"/>
+    <path d="M-50 310 C 250 240, 500 380, 800 310 S 1250 280, 1300 340"/>
+    <path d="M-50 390 C 250 320, 500 460, 800 390 S 1250 360, 1300 420"/>
+    <path d="M-50 470 C 250 400, 500 540, 800 470 S 1250 440, 1300 500"/>
+  </g>
+  <rect x="0" y="430" width="1200" height="200" fill="#0f3c4b"/>
+  <text x="72" y="150" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="38" letter-spacing="8" fill="#1f425b">PORTOFOLIO</text>
+  <text x="66" y="290" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="128" fill="#16384f">FUAD HASAN</text>
+  <text x="72" y="360" font-family="DejaVu Sans, sans-serif" font-size="34" fill="#1f425b">Student · Developer · Technology Enthusiast</text>
+  <text x="72" y="520" font-family="DejaVu Sans, sans-serif" font-size="30" fill="#ffffff">Learning through exploration, building through practice.</text>
+  <text x="72" y="570" font-family="DejaVu Sans, sans-serif" font-weight="bold" font-size="26" fill="#f2a33a">foead.web.id</text>
+</svg>
